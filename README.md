@@ -9,6 +9,7 @@ A web application for real-time text conversion between the standard alphabet an
 
 **[website →](https://klobay.github.io/Runora-Converter/)**
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W5N623QS8P)
 ---
 
 ## 🎯 Overview
